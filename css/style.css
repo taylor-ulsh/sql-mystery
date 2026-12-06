@@ -18,7 +18,7 @@
   --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
 }
 
-/* The language switch: only header and notice text in the active language is shown. */
+/* The language switch: only header, intro and notice text in the active language is shown. */
 html[lang="da"] span[lang="en"],
 html[lang="en"] span[lang="da"] { display: none; }
 html:not(.js) .lang-toggle,
@@ -94,13 +94,25 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .lang-toggle button[aria-pressed="true"] { color: var(--accent); font-weight: 500; }
 
 .game { flex: 1; padding-block: 32px; }
-.notice { margin: 0 0 20px; color: var(--muted); font-size: 15px; }
+/* the introduction above the query box, with the case-file drawing beside it */
+.intro { display: grid; grid-template-columns: 1fr minmax(0, 340px); gap: 40px; align-items: center; margin-bottom: 32px; }
+.intro-text > p { margin: 0 0 16px; color: var(--muted); max-width: 62ch; }
+.intro .section-label { margin-bottom: 14px; font: 400 14px var(--mono); color: var(--accent); }
+.intro h1 { margin: 0 0 18px; font-size: clamp(30px, 4vw, 40px); font-weight: 600; line-height: 1.15; letter-spacing: -.01em; }
+.intro-art { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+@media (max-width: 760px) {
+  .intro { grid-template-columns: 1fr; gap: 22px; }
+  .intro-art { order: -1; max-width: 420px; }
+}
+.intro-text > p.notice { margin: 4px 0 0; font-size: 15px; }
+/* status badge, same as "In progress" on the ulsh.dk Projects page */
 .badge {
   display: inline-block; margin-right: 8px; padding: 2px 10px;
   color: var(--amber); background: rgba(227, 179, 65, .09);
   border: 1px solid rgba(227, 179, 65, .45); border-radius: 999px;
   font: 400 12px/1.6 var(--mono); white-space: nowrap;
 }
+.badge::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: currentColor; margin-right: 7px; vertical-align: 1px; }
 
 /* 16px text stops iPhones from zooming in when the box is tapped. */
 textarea {

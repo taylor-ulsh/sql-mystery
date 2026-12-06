@@ -61,10 +61,21 @@
   </header>
 
   <main class="wrap game" id="main" lang="en">
-    <p class="notice">
-      <span lang="da"><span class="badge">Planlagt</span> Spillet er stadig under udvikling</span>
-      <span lang="en"><span class="badge">Planned</span> This game is still being built</span>
-    </p>
+    <section class="intro">
+      <div class="intro-text">
+        <p class="section-label">SELECT * FROM mystery;</p>
+        <h1>SQL Mystery</h1>
+        <p>
+          <span lang="da">Et detektivspil, hvor sporene ligger i en database, og SQL er dit eneste værktøj. Der kommer en sag, der skal opklares, og du finder ud af, hvad der skete, ved at spørge databasen, én SELECT ad gangen.</span>
+          <span lang="en">A detective game where the clues live in a database and SQL is your only tool. There will be a case to crack, and you'll find out what happened by querying the database, one SELECT at a time.</span>
+        </p>
+        <p class="notice">
+          <span lang="da"><span class="badge">I gang</span> Sagen er ikke skrevet endnu, men forespørgselsboksen herunder virker allerede. Prøv den!</span>
+          <span lang="en"><span class="badge">In progress</span> The case isn't written yet, but the query box below already works. Give it a try!</span>
+        </p>
+      </div>
+      <img class="intro-art" src="images/case-file.jpg" width="800" height="500" alt="A drawing of a case file stamped UNSOLVED, with a magnifying glass over a row where the alibi is NULL">
+    </section>
     <textarea id="query" rows="6" cols="60">SELECT 'hello' AS greeting, 1 + 1 AS answer;</textarea>
     <button id="run">Run</button>
     <button id="clear" type="button">Clear</button>

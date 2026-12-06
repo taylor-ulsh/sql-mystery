@@ -15,4 +15,4 @@ I like turning questions into queries, so I'm building a mystery you solve with 
 
 ## Status
 
-Planned. The query page works, but the case itself isn't written yet. It's one of the projects on my website, [ulsh.dk](https://ulsh.dk/projects/).
+In progress. The query page works, but the case itself isn't written yet. It's one of the projects on my website, [ulsh.dk](https://ulsh.dk/projects/).
